@@ -1,0 +1,70 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+}
+
+.container {
+  width: 600px;
+  margin: 50px auto;
+}
+
+h1 {
+  font-size: 60px;
+  color: #1f3347;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-size: 18px;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+input,
+textarea {
+  padding: 12px;
+  font-size: 18px;
+  border: 1px solid gray;
+  border-radius: 3px;
+}
+
+textarea {
+  height: 100px;
+  resize: none;
+}
+
+button {
+  width: 130px;
+  padding: 12px;
+  margin-top: 25px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e9e9e9;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d8d8d8;
+}
+
+.feedback-list {
+  margin-top: 40px;
+}
+
+.card {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+}
